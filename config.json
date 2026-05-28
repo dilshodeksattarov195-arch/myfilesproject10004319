@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerdonnect",
+        "uuid": 2310665,
+        "checksum": "yv7f6dj"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
